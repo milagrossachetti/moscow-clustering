@@ -1,4 +1,4 @@
-artifact_path: mlartifacts/models/m-5f9a1c78c1514c179af45aee1f54243f/artifacts
+artifact_path: mlartifacts/models/m-c06fa5f6b966496093a8ba5e281dbb0f/artifacts
 flavors:
   python_function:
     env:
@@ -16,11 +16,11 @@ flavors:
     skops_trusted_types: null
 is_signature_from_type_hint: false
 mlflow_version: 3.17.1
-model_id: m-5f9a1c78c1514c179af45aee1f54243f
+model_id: m-c06fa5f6b966496093a8ba5e281dbb0f
 model_size_bytes: 415994
-model_uuid: m-5f9a1c78c1514c179af45aee1f54243f
+model_uuid: m-c06fa5f6b966496093a8ba5e281dbb0f
 prompts: null
-run_id: 1b804c9ba2ff4b43a48bb3bee205f8f5
+run_id: 939f3df177364391915661e543b0f1ad
 saved_input_example_info:
   artifact_path: input_example.json
   pandas_orient: split
@@ -33,4 +33,4 @@ signature:
   outputs: '[{"type": "integer", "required": true}]'
   params: null
 type_hint_from_example: false
-utc_time_created: '2026-12-21 12:21:49.133169'
+utc_time_created: '2026-12-21 18:23:41.961522'

@@ -46,8 +46,8 @@ mlartifacts/       artefactos de cada ejecución (modelo final, perfiles, gráfi
 Probado con Python 3.13.
 
 ```bash
-git clone https://github.com/milagrossachetti/<repo>.git
-cd <repo>
+git clone https://github.com/milagrossachetti/moscow-clustering.git
+cd moscow-clustering
 python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
@@ -58,6 +58,19 @@ En Jupyter: abrir el notebook → **Kernel → Restart Kernel and Run All Cells*
 `01_clustering.ipynb` tarda unos 2–3 minutos (el estadístico gap y la estabilidad ajustan cientos
 de K-means) y regenera `data/processed/`, `reports/figures/` y los runs de MLflow. Los notebooks ya
 están guardados **con sus salidas**, así que también se pueden leer sin ejecutarlos.
+
+## Ejecutar en Google Colab
+[![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/milagrossachetti/moscow-clustering/blob/main/notebooks/01_clustering.ipynb)
+
+1. Abrir el notebook con el botón de arriba.
+2. Ejecutar la **primera celda de código** ("Ejecutar en Google Colab"): clona el repositorio, instala
+   las versiones de `requirements.txt` y se ubica en `notebooks/`.
+3. Menú **Entorno de ejecución → Reiniciar sesión** (Colab trae otras versiones de pandas y numpy ya cargadas).
+4. **Entorno de ejecución → Ejecutar todas.** La primera celda detecta que el repo ya está clonado y no reinstala.
+
+Limitaciones: lo que genera el notebook en Colab (runs de MLflow, figuras) se borra al cerrar la
+sesión, y `mlflow ui` no se puede abrir desde Colab. Para ver MLflow, usar la sección siguiente en
+una computadora local (el repositorio ya trae todos los runs).
 
 ## Ver las ejecuciones en MLflow
 El repositorio incluye `mlflow.db` y `mlartifacts/`, así que **no hace falta ejecutar el notebook**.
