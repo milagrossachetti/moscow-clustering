@@ -1,0 +1,36 @@
+artifact_path: mlartifacts/models/m-5f9a1c78c1514c179af45aee1f54243f/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.13.18
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.9.1
+    skops_trusted_types: null
+is_signature_from_type_hint: false
+mlflow_version: 3.17.1
+model_id: m-5f9a1c78c1514c179af45aee1f54243f
+model_size_bytes: 415994
+model_uuid: m-5f9a1c78c1514c179af45aee1f54243f
+prompts: null
+run_id: 1b804c9ba2ff4b43a48bb3bee205f8f5
+saved_input_example_info:
+  artifact_path: input_example.json
+  pandas_orient: split
+  serving_input_path: serving_input_example.json
+  type: dataframe
+signature:
+  inputs: '[{"type": "double", "name": "log_precio_rel", "required": true}, {"type":
+    "double", "name": "log1p_to_center_km", "required": true}, {"type": "double",
+    "name": "log1p_metro_distance_min", "required": true}]'
+  outputs: '[{"type": "integer", "required": true}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-12-21 12:21:49.133169'

@@ -1,0 +1,11 @@
+# Versiones probadas juntas. Fijarlas garantiza que el notebook
+# dé los mismos resultados en cualquier máquina (reproducibilidad).
+pandas==3.0.5
+numpy==2.5.3
+matplotlib==3.11.2
+seaborn==0.13.2
+scipy==1.18.1
+scikit-learn==1.9.1
+mlflow==3.17.1
+jupyter
+ipykernel

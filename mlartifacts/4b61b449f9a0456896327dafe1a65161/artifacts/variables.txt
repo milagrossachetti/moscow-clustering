@@ -1,0 +1,9 @@
+log_precio_rel
+log1p_to_center_km
+log1p_metro_distance_min
+building_age
+total_floors
+ceiling_height
+log_total_area
+rooms
+kitchen_area

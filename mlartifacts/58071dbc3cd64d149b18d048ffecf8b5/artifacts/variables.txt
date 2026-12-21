@@ -1,0 +1,3 @@
+log_price_per_sqm
+log1p_to_center_km
+log1p_metro_distance_min

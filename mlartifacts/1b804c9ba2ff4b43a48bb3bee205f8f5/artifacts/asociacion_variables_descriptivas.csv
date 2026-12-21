@@ -1,0 +1,15 @@
+,tipo,efecto,métrica
+okrug,categórica,0.7101,V de Cramér
+district,categórica,0.8448,V de Cramér
+metro_distance_type,categórica,0.5217,V de Cramér
+building_type,categórica,0.0366,V de Cramér
+renovation,categórica,0.0384,V de Cramér
+seller_type,categórica,0.011,V de Cramér
+has_balcony,categórica,0.0061,V de Cramér
+total_area,numérica,-0.0,η² Kruskal-Wallis
+rooms,numérica,0.0,η² Kruskal-Wallis
+floor,numérica,0.0,η² Kruskal-Wallis
+total_floors,numérica,0.0,η² Kruskal-Wallis
+building_age,numérica,0.0001,η² Kruskal-Wallis
+ceiling_height,numérica,0.0005,η² Kruskal-Wallis
+mortgage_rate_at_listing,numérica,-0.0,η² Kruskal-Wallis

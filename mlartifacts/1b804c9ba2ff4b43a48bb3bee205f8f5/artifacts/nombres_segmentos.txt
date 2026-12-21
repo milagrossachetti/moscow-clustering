@@ -1,0 +1,4 @@
+1: S1 Centro premium
+2: S2 Ciudad consolidada bien conectada
+3: S3 Ciudad media dependiente de transporte
+4: S4 Nueva Moscú / periferia
