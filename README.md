@@ -25,12 +25,16 @@ distancia al centro y minutos al metro (en log y estandarizadas).
 Métricas del modelo final: silueta 0,376 · Calinski-Harabasz 50.700 · Davies-Bouldin 0,898 ·
 varianza explicada 75,7% · estabilidad por remuestreo (ARI) 0,967 · Hopkins 0,963.
 
+![Mapa de los distritos según su segmento dominante](reports/figures/01_mapa_distritos.png)
+
 ## Estructura
 ```
 data/raw/          datos originales (no se modifican nunca)
 data/processed/    datos limpios y segmentados, generados por el notebook 01
+data/geo/          límites de los distritos (GIS-Lab / © OpenStreetMap, ODbL) para el mapa
 notebooks/         00 (verificación del entorno) y 01 (clustering completo)
 src/config.py      rutas, semilla, variables de agrupamiento y configuración de MLflow
+src/preparar_geo.py adapta los límites de los distritos a los nombres del dataset
 reports/figures/   gráficos exportados
 mlflow.db          registro de todas las ejecuciones (MLflow)
 mlartifacts/       artefactos de cada ejecución (modelo final, perfiles, gráficos)
