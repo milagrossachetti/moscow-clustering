@@ -77,6 +77,15 @@ sesión, y `mlflow ui` no se puede abrir desde Colab. Para ver MLflow, usar la s
 una computadora local (el repositorio ya trae todos los runs).
 
 ## Ver las ejecuciones en MLflow
+
+### Online (DagsHub), sin instalar nada
+**https://dagshub.com/milagrossachetti/moscow-clustering.mlflow**
+
+Es el mismo experimento `moscow-secondary-clustering`, con las 20 corridas, alojado en el servidor MLflow de DagsHub y abierto a cualquiera con el link.
+
+**Cómo se cargó:** con [`notebooks/02_subir_mlflow_dagshub.ipynb`](notebooks/02_subir_mlflow_dagshub.ipynb) (se abre en Colab), que ejecuta `src/subir_a_dagshub.py`: copia las corridas de `mlflow.db` (parámetros, métricas, etiquetas, artefactos y el modelo final) sin volver a entrenar. Pide el token de DagsHub con un recuadro oculto, así que el token nunca queda en el repo. En DagsHub el modelo final se carga con `mlflow.sklearn.load_model("runs:/<run_id>/modelo")`.
+
+### En local
 El repositorio incluye `mlflow.db` y `mlartifacts/`, así que **no hace falta ejecutar el notebook**.
 
 Con el entorno virtual activado y desde la **raíz del repositorio** (la carpeta que contiene `mlflow.db`):
